@@ -1,0 +1,5 @@
+{
+  "name": "HelpYouWrite",
+  "description": "An intelligent writing assistant that rewrites your text into various tones including story, formal, friendly, and grammatically correct styles using Gemini AI.",
+  "requestFramePermissions": []
+}
